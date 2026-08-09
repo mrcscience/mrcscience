@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | MRCSS - Science Society of Mahinda Rajapaksa College</title>
+  <meta name="description" content="Send messages directly to the Science Society of Mahinda Rajapaksa College at sciencesocietymrc@gmail.com. Get in touch for inquiries and events.">
+  
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo-container">
+        <img src="assets/images/logo.jpg" alt="MRCSS Shield Logo" class="brand-logo">
+        <span class="brand-title">MRCSS</span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="events.html" class="nav-link">Events</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+          <li><button class="btn btn-gold btn-register" style="padding: 0.5rem 1.4rem; font-size: 0.9rem;">Join Us</button></li>
+        </ul>
+      </nav>
+
+      <button class="mobile-toggle" aria-label="Toggle navigation menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main style="padding-top: calc(var(--nav-height) + 3rem);">
+    
+    <!-- Title Section -->
+    <section class="container" style="margin-bottom: 3.5rem; text-align: center;">
+      <span class="section-tag">Get In Touch</span>
+      <h1 class="section-title">Contact MRCSS Committee</h1>
+      <p class="section-desc" style="max-width: 650px; margin: 0.5rem auto 0 auto;">
+        Have a question about our upcoming robotics competition, science fair, or membership? Send us a direct message below.
+      </p>
+    </section>
+
+    <!-- Main Contact Section (Grid layout) -->
+    <section class="container" style="margin-bottom: 5rem;">
+      <div class="contact-grid">
+        
+        <!-- Contact Info Cards Column -->
+        <div class="contact-info-card glass-card">
+          <h2 style="font-family: var(--font-heading); font-size: 1.6rem; color: #FFFFFF;">
+            Contact Details
+          </h2>
+          <p style="font-size: 0.95rem; color: var(--text-muted); margin-top: -0.5rem;">
+            Feel free to reach out via email or visit our college science laboratory complex.
+          </p>
+
+          <!-- Detail 1: Target Email -->
+          <div class="contact-detail-item">
+            <div class="contact-icon">
+              <i class="fa-regular fa-envelope"></i>
+            </div>
+            <div>
+              <div class="contact-detail-title">Official Email</div>
+              <div class="contact-detail-text">
+                <a href="mailto:sciencesocietymrc@gmail.com" class="email-highlight">sciencesocietymrc@gmail.com</a>
+              </div>
+              <div style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.2rem;">
+                Direct recipient for all website messages
+              </div>
+            </div>
+          </div>
+
+          <!-- Detail 2: Location -->
+          <div class="contact-detail-item">
+            <div class="contact-icon">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <div class="contact-detail-title">College Address</div>
+              <div class="contact-detail-text">
+                Mahinda Rajapaksa College, Pitipana, Homagama, Western Province, Sri Lanka.
+              </div>
+            </div>
+          </div>
+
+          <!-- Direct Action Buttons -->
+          <div style="margin-top: 1rem; border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 1.5rem;">
+            <a href="mailto:sciencesocietymrc@gmail.com" class="btn btn-gold" style="width: 100%;">
+              <i class="fa-solid fa-paper-plane"></i> Send Direct Mail via App
+            </a>
+          </div>
+        </div>
+
+        <!-- Message Sending Area Form -->
+        <div class="glass-card" style="padding: 2.2rem;">
+          <div style="margin-bottom: 1.5rem;">
+            <h2 style="font-family: var(--font-heading); font-size: 1.6rem; color: #FFFFFF;">
+              Send Message to <span style="color: var(--primary-gold);">sciencesocietymrc@gmail.com</span>
+            </h2>
+            <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.3rem;">
+              Fill out the form below to transmit your message directly to our official inbox.
+            </p>
+          </div>
+
+          <form id="contactForm">
+            <div class="form-group">
+              <label class="form-label" for="contactName">Your Name *</label>
+              <input type="text" id="contactName" class="form-control" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contactEmail">Your Email Address *</label>
+              <input type="email" id="contactEmail" class="form-control" placeholder="name@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contactSubject">Subject / Topic *</label>
+              <select id="contactSubject" class="form-control" style="background: #141824;" required>
+                <option value="General Inquiry">General Inquiry</option>
+                <option value="Event & Competition Registration">Event & Competition Registration</option>
+                <option value="Science Exhibition Participation">Science Exhibition Participation</option>
+                <option value="Sponsorship & Partnership">Sponsorship & Partnership</option>
+                <option value="Media & Press Inquiry">Media & Press Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contactMessage">Message Content *</label>
+              <textarea id="contactMessage" class="form-control" maxlength="500" placeholder="Type your message here for sciencesocietymrc@gmail.com..." required></textarea>
+              <div class="char-counter" id="charCounter">0 / 500 characters</div>
+            </div>
+
+            <button type="submit" class="btn btn-crimson" style="width: 100%; font-size: 1rem; padding: 0.85rem;">
+              Send Message to sciencesocietymrc@gmail.com <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Location Map Card Section -->
+    <section class="container" style="margin-bottom: 4rem;">
+      <div class="glass-card" style="padding: 2rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem;">
+        <div>
+          <h3 style="font-family: var(--font-heading); font-size: 1.4rem; color: #FFFFFF;">
+            <i class="fa-solid fa-map-location-dot" style="color: var(--primary-gold)"></i> Mahinda Rajapaksa College
+          </h3>
+          <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.3rem;">
+            Pitipana, Homagama - Science Building Complex & Observatory Deck
+          </p>
+        </div>
+        <a href="https://maps.google.com/?q=Mahinda+Rajapaksa+College+Homagama" target="_blank" class="btn btn-glass">
+          Get Google Maps Directions <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Interactive Tally Registration Pop-Up Window Modal -->
+  <div class="modal-overlay" id="registrationModal">
+    <div class="modal-container" style="max-width: 680px; width: 92%; padding: 1.2rem; background: var(--bg-surface-elevated); border: 1px solid var(--primary-gold);">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div style="margin-bottom: 0.8rem; padding-right: 2rem;">
+        <h3 class="modal-title" style="font-size: 1.4rem;" id="modalEventTitle">Vortex Robotics Competition 2026</h3>
+        <p class="modal-subtitle" style="margin-bottom: 0;">Fill out the official registration form below to confirm your participation.</p>
+      </div>
+
+      <div style="width: 100%; height: 580px; border-radius: 12px; overflow: hidden; background: #0E121A; border: 1px solid rgba(255, 199, 44, 0.15);">
+        <iframe src="https://tally.so/embed/yPbyRW?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" width="100%" height="100%" frameborder="0" marginheight="0" marginwidth="0" title="Vortex Robotics Competition Registration"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer with Social Links -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="assets/images/logo.jpg" alt="MRCSS Shield Logo">
+            <span>MRCSS</span>
+          </div>
+          <p class="footer-desc">
+            Science Society of Mahinda Rajapaksa College. Dedicated to scientific excellence, discovery, and empowering future leaders.
+          </p>
+          <div class="social-links-grid">
+            <a href="https://whatsapp.com/channel/0029VbCURRfIN9ihmDmP5H3e" target="_blank" class="social-icon-btn whatsapp" title="Join WhatsApp Channel">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="https://www.facebook.com/ScienceSocietyofMRC/" target="_blank" class="social-icon-btn facebook" title="Follow on Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com/sciencesocietymrch?igsh=NXBpbGs5bDdmcjJt" target="_blank" class="social-icon-btn instagram" title="Follow on Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/science-society-of-mahinda-rajapaksha-college-homagama-95a315414?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="social-icon-btn linkedin" title="Connect on LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:sciencesocietymrc@gmail.com" class="social-icon-btn" style="background: rgba(139, 0, 0, 0.4);" title="Send Email">
+              <i class="fa-regular fa-envelope"></i>
+            </a>
+            <a href="https://www.youtube.com/@sciencesocietyMRCH" target="_blank" class="social-icon-btn youtube" title="Subscribe on YouTube">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-links-title">Quick Navigation</h4>
+          <ul class="footer-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events & Calendar</a></li>
+            <li><a href="about.html">About Our Society</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-links-title">Contact Info</h4>
+          <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.8rem;">
+            <i class="fa-solid fa-envelope" style="color: var(--primary-gold)"></i> 
+            <a href="mailto:sciencesocietymrc@gmail.com" style="color: var(--primary-gold); font-weight: 600;">sciencesocietymrc@gmail.com</a>
+          </p>
+          <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.8rem;">
+            <i class="fa-solid fa-location-dot" style="color: var(--primary-gold)"></i> Mahinda Rajapaksa College, Homagama, Sri Lanka
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Science Society of Mahinda Rajapaksa College (MRCSS). All Rights Reserved.</p>
+        <p>Built with <i class="fa-solid fa-heart" style="color: var(--primary-crimson)"></i> by MRCSS Tech Team</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

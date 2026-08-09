@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events & Calendar | MRCSS - Science Society of Mahinda Rajapaksa College</title>
+  <meta name="description" content="Explore upcoming flagship events including Vortex Robotics Competition 2026 and Vortex Innovation Exhibition 2026. Register online.">
+  
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo-container">
+        <img src="assets/images/logo.jpg" alt="MRCSS Shield Logo" class="brand-logo">
+        <span class="brand-title">MRCSS</span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="events.html" class="nav-link active">Events</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li><button class="btn btn-gold btn-register" style="padding: 0.5rem 1.4rem; font-size: 0.9rem;">Join Us</button></li>
+        </ul>
+      </nav>
+
+      <button class="mobile-toggle" aria-label="Toggle navigation menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main style="padding-top: calc(var(--nav-height) + 3rem);">
+    
+    <!-- Events Page Title Banner -->
+    <section class="container" style="margin-bottom: 3rem; text-align: center;">
+      <span class="section-tag">Schedule & Flagship Activities</span>
+      <h1 class="section-title">Society Events & Calendar</h1>
+      <p class="section-desc" style="max-width: 650px; margin: 0.5rem auto 0 auto;">
+        Join us on 14th September 2026 for our premier Vortex Robotics Competition and Vortex Innovation Exhibition.
+      </p>
+    </section>
+
+    <!-- Interactive Event Calendar Section -->
+    <section class="container">
+      <div class="calendar-wrapper">
+        <div class="calendar-header">
+          <div class="calendar-title">
+            <i class="fa-regular fa-calendar-days"></i>
+            <span id="calMonthTitle">September 2026</span>
+          </div>
+
+          <div class="calendar-controls">
+            <button class="cal-btn" id="calPrevBtn" aria-label="Previous Month">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button class="cal-btn" id="calNextBtn" aria-label="Next Month">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Days of Week Header -->
+        <div class="calendar-grid" style="margin-bottom: 0.5rem;">
+          <div class="calendar-day-name">Sun</div>
+          <div class="calendar-day-name">Mon</div>
+          <div class="calendar-day-name">Tue</div>
+          <div class="calendar-day-name">Wed</div>
+          <div class="calendar-day-name">Thu</div>
+          <div class="calendar-day-name">Fri</div>
+          <div class="calendar-day-name">Sat</div>
+        </div>
+
+        <!-- Dynamic Days Grid -->
+        <div class="calendar-grid" id="calendarDaysGrid">
+          <!-- Populated dynamically via app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Glass Event Cards Catalog Section -->
+    <section class="section-padding" style="padding-top: 1rem;">
+      <div class="container">
+        
+        <!-- Search & Filter Controls -->
+        <div class="events-filter-bar">
+          <div class="filter-pills">
+            <button class="filter-pill active" data-category="all">All Events</button>
+            <button class="filter-pill" data-category="competitions">Competitions</button>
+            <button class="filter-pill" data-category="exhibitions">Exhibitions</button>
+          </div>
+
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="eventSearchInput" placeholder="Search events by title or keyword...">
+          </div>
+        </div>
+
+        <!-- Events Grid (Glass Cards) -->
+        <div class="events-grid" id="eventsContainer">
+          
+          <!-- Event Card 1: Vortex Robotics Competition 2026 -->
+          <div class="event-card glass-card" data-category="competitions">
+            <div class="event-image-container">
+              <img src="assets/images/event_robotics.jpg" alt="Vortex Robotics Competition 2026" class="event-image">
+              <span class="event-category-badge">Competitions</span>
+              <span class="event-date-badge">SEP 14, 2026</span>
+            </div>
+            <div class="event-card-body">
+              <h3 class="event-title">Vortex Robotics Competition 2026</h3>
+              <p class="event-desc">
+                Inter-school robotics tournament featuring autonomous line followers, maze solvers, and custom micro-bot combat arenas.
+              </p>
+              
+              <div class="event-meta-list">
+                <div class="event-meta-item">
+                  <i class="fa-regular fa-clock"></i> 08:00 AM ONWARDS
+                </div>
+                <div class="event-meta-item">
+                  <i class="fa-solid fa-location-dot"></i> Middle Section Auditorium
+                </div>
+                <div class="event-meta-item">
+                  <i class="fa-solid fa-ticket"></i> 20 Seats Remaining
+                </div>
+              </div>
+
+              <div class="event-card-footer">
+                <button class="btn-register" data-event-title="Vortex Robotics Competition 2026">Register</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event Card 2: Vortex Innovation Exhibition 2026 -->
+          <div class="event-card glass-card" data-category="exhibitions">
+            <div class="event-image-container">
+              <img src="assets/images/event_science_fair.jpg" alt="Vortex Innovation Exhibition 2026" class="event-image">
+              <span class="event-category-badge">Exhibitions</span>
+              <span class="event-date-badge">SEP 14, 2026</span>
+            </div>
+            <div class="event-card-body">
+              <h3 class="event-title">Vortex Innovation Exhibition 2026</h3>
+              <p class="event-desc">
+                Exclusive exhibition showcasing innovative student models, green energy prototypes, chemistry experiments, and biological displays.
+              </p>
+              
+              <div class="event-meta-list">
+                <div class="event-meta-item">
+                  <i class="fa-regular fa-clock"></i> 08:00 AM ONWARDS
+                </div>
+                <div class="event-meta-item">
+                  <i class="fa-solid fa-location-dot"></i> Junior Secondary Section Auditorium
+                </div>
+                <div class="event-meta-item">
+                  <i class="fa-solid fa-ticket"></i> 20 Seats Remaining
+                </div>
+              </div>
+
+              <div class="event-card-footer">
+                <button class="btn btn-glass" style="width: 100%; border-color: var(--primary-gold); color: var(--primary-gold); cursor: default; font-weight: 700;" disabled>
+                  <i class="fa-solid fa-envelope-open-text"></i> Invited Schools Only
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Interactive Tally Registration Pop-Up Window Modal -->
+  <div class="modal-overlay" id="registrationModal">
+    <div class="modal-container" style="max-width: 680px; width: 92%; padding: 1.2rem; background: var(--bg-surface-elevated); border: 1px solid var(--primary-gold);">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div style="margin-bottom: 0.8rem; padding-right: 2rem;">
+        <h3 class="modal-title" style="font-size: 1.4rem;" id="modalEventTitle">Vortex Robotics Competition 2026</h3>
+        <p class="modal-subtitle" style="margin-bottom: 0;">Fill out the official registration form below to confirm your participation.</p>
+      </div>
+
+      <div style="width: 100%; height: 580px; border-radius: 12px; overflow: hidden; background: #0E121A; border: 1px solid rgba(255, 199, 44, 0.15);">
+        <iframe src="https://tally.so/embed/yPbyRW?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" width="100%" height="100%" frameborder="0" marginheight="0" marginwidth="0" title="Vortex Robotics Competition Registration"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer with Social Links -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="assets/images/logo.jpg" alt="MRCSS Shield Logo">
+            <span>MRCSS</span>
+          </div>
+          <p class="footer-desc">
+            Science Society of Mahinda Rajapaksa College. Dedicated to scientific excellence, discovery, and empowering future leaders.
+          </p>
+          <div class="social-links-grid">
+            <a href="https://whatsapp.com/channel/0029VbCURRfIN9ihmDmP5H3e" target="_blank" class="social-icon-btn whatsapp" title="Join WhatsApp Channel">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="https://www.facebook.com/ScienceSocietyofMRC/" target="_blank" class="social-icon-btn facebook" title="Follow on Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com/sciencesocietymrch?igsh=NXBpbGs5bDdmcjJt" target="_blank" class="social-icon-btn instagram" title="Follow on Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/science-society-of-mahinda-rajapaksha-college-homagama-95a315414?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="social-icon-btn linkedin" title="Connect on LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:sciencesocietymrc@gmail.com" class="social-icon-btn" style="background: rgba(139, 0, 0, 0.4);" title="Send Email">
+              <i class="fa-regular fa-envelope"></i>
+            </a>
+            <a href="https://www.youtube.com/@sciencesocietyMRCH" target="_blank" class="social-icon-btn youtube" title="Subscribe on YouTube">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-links-title">Quick Navigation</h4>
+          <ul class="footer-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events & Calendar</a></li>
+            <li><a href="about.html">About Our Society</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-links-title">Contact Info</h4>
+          <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.8rem;">
+            <i class="fa-solid fa-envelope" style="color: var(--primary-gold)"></i> 
+            <a href="mailto:sciencesocietymrc@gmail.com" style="color: var(--primary-gold); font-weight: 600;">sciencesocietymrc@gmail.com</a>
+          </p>
+          <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.8rem;">
+            <i class="fa-solid fa-location-dot" style="color: var(--primary-gold)"></i> Mahinda Rajapaksa College, Homagama, Sri Lanka
+          </p>
+          <p style="font-size: 0.85rem; color: var(--text-muted);">
+            <i class="fa-regular fa-clock" style="color: var(--primary-gold)"></i> Mon - Fri: 08:00 AM - 04:00 PM
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Science Society of Mahinda Rajapaksa College (MRCSS). All Rights Reserved.</p>
+        <p>Built with <i class="fa-solid fa-heart" style="color: var(--primary-crimson)"></i> by MRCSS Tech Team</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
